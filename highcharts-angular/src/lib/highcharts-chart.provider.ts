@@ -11,7 +11,7 @@ import type Highcharts from 'highcharts/esm/highcharts';
 
 const emptyModuleFactoryFunction: ModuleFactoryFunction = () => [];
 const defaultInstanceFactoryFunction: InstanceFactoryFunction = () =>
-  import('highcharts/esm/highcharts').then(m => m.default);
+  import('highcharts/esm/highcharts.js').then(m => m.default);
 
 function provideHighchartsInstance(instance: InstanceFactoryFunction | undefined): EnvironmentProviders {
   return makeEnvironmentProviders([
