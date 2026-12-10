@@ -37,7 +37,7 @@
   },
   "devDependencies": {
     "@angular/build": "^19.2.5",
-    "@angular/cli": "^19.2.5",
+    "@angular/cli": "^22.3.1",
     "@angular/compiler-cli": "^19.2.0",
     "@angular/platform-browser-dynamic": "^19.2.0",
     "@highcharts/map-collection": "^2.3.0",
@@ -59,7 +59,7 @@
     "standard-version": "^9.3.2",
     "ts-node": "^10.4.0",
     "typescript": "5.6.3",
-    "typescript-eslint": "8.27.0"
+    "typescript-eslint": "8.75.0"
   },
   "allowScripts": {
     "esbuild@0.25.12": true,
