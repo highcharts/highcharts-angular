@@ -13,7 +13,6 @@ import { ModuleFactoryFunction } from './types';
 @Component({
   selector: 'highcharts-test',
   imports: [HighchartsChartComponent],
-  standalone: true,
   template: `<highcharts-chart [options]="{}" />`,
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
